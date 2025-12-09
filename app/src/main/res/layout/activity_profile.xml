@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/profile_wrap"
+    tools:context=".ProfileActivity"
+    android:rowCount="7"
+    android:columnCount="1"
+    >
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <ImageButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/back_img"
+            android:background="@color/bg_main"
+            android:id="@+id/back_butt_login"
+            android:layout_margin="40dp"
+
+            >
+
+        </ImageButton>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="40dp"
+            android:text="@string/profile_header_text"
+            android:fontFamily="@font/bellota_regular"
+            android:textSize="20dp"
+            >
+
+        </TextView>
+    </LinearLayout>
+
+
+
+         <TextView
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:fontFamily="@font/bellota_regular"
+             android:textSize="20dp"
+             android:text="Имя пользователя: "
+             android:layout_margin="5dp"
+             />
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/bellota_regular"
+        android:textAlignment="center"
+        android:textSize="20dp"
+        android:id="@+id/profile_username"
+        android:layout_margin="5dp"
+        />
+
+         <TextView
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:text="Эл. почта: "
+             android:fontFamily="@font/bellota_regular"
+             android:textSize="20dp"
+             android:layout_margin="5dp"
+
+             />
+
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/bellota_regular"
+        android:textAlignment="center"
+        android:textSize="20dp"
+        android:id="@+id/profile_email"
+        android:layout_margin="5dp"
+
+        />
+
+
+         <TextView
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:text="Номер телефона: "
+             android:fontFamily="@font/bellota_regular"
+             android:textSize="20dp"
+             android:layout_margin="5dp"
+
+             />
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/bellota_regular"
+        android:textAlignment="center"
+        android:textSize="20dp"
+        android:id="@+id/profile_phone"
+        android:layout_margin="5dp"
+
+        />
+
+         <TextView
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:text="Дата регистрации: "
+             android:fontFamily="@font/bellota_regular"
+             android:textSize="20dp"
+             android:layout_margin="5dp"
+
+             />
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/bellota_regular"
+        android:textAlignment="center"
+        android:textSize="20dp"
+        android:id="@+id/profile_regdate"
+        android:layout_margin="5dp"
+        android:editable="false"
+
+        />
+
+    <Button
+        android:id="@+id/delete_account_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Удалить аккаунт"
+        android:layout_margin="10dp">
+
+    </Button>
+
+    <Button
+        android:id="@+id/signout_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Выйти из аккаунта"
+        android:layout_margin="10dp">
+
+    </Button>
+
+<!--        <EditText-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:fontFamily="@font/bellota_regular"-->
+<!--            android:textAlignment="center"-->
+<!--            android:textSize="20dp"-->
+<!--            android:id="@+id/profile_username"-->
+<!--            />-->
+
+
+
+
+
+</GridLayout>

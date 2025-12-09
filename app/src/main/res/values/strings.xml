@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">help_please</string>
+    <string name="greetings">Добро пожаловать!</string>
+    <string name="signin_text">Войти</string>
+    <string name="signup_text">Регистрация</string>
+    <string name="username_input_text">Логин</string>
+    <string name="password_input_text">Пароль</string>
+    <string name="email_input_text">Эл. почта</string>
+    <string name="phone_input_text">Номер тел.</string>
+    <string name="login_button_text">Войти</string>
+    <string name="reg_button_text">Зарегистрироваться</string>
+    <string name="please_input_data">Введите данные, чтобы продолжить</string>
+    <string name="password_input_repeat_text">Пароль (ещё раз)</string>
+    <string name="profile_header_text">Профиль</string>
+</resources>
